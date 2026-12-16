@@ -15,8 +15,8 @@ Use it for startup discovery, competitor watch, lead generation, investment sour
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Microlaunch Product API](#microlaunch-product-api) | `/v2/microlaunch/product` | 1 | Fetch one Microlaunch launch by URL or slug. |
-| [Microlaunch Search API](#microlaunch-search-api) | `/v2/microlaunch/search` | 1 | Search Microlaunch launches by keyword or by a tag or listing URL. |
+| [Microlaunch Product API](#microlaunch-product-api) | `/v2/microlaunch/product` | 100 | Fetch one Microlaunch launch by URL or slug. |
+| [Microlaunch Search API](#microlaunch-search-api) | `/v2/microlaunch/search` | 100 | Search Microlaunch launches by keyword or by a tag or listing URL. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Fetch one Microlaunch launch by URL or slug.
 
-`GET | POST https://api.piloterr.com/v2/microlaunch/product` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/microlaunch/product` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -237,7 +237,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search Microlaunch launches by keyword or by a tag or listing URL.
 
-`GET | POST https://api.piloterr.com/v2/microlaunch/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/microlaunch/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -414,7 +414,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/microlaunch/product` **1**, `/v2/microlaunch/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/microlaunch/product` **100**, `/v2/microlaunch/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Microlaunch API return?
 
