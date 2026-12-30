@@ -15,7 +15,7 @@ import (
 
 func main() {
 	params := url.Values{}
-	params.Set("query", "https://microlaunch.net/p/koru")
+	params.Set("query", "koru")
 
 	req, _ := http.NewRequest("GET", "https://api.piloterr.com/v2/microlaunch/product?"+params.Encode(), nil)
 	req.Header.Set("x-api-key", os.Getenv("PILOTERR_API_KEY"))

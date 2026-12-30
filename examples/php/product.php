@@ -3,7 +3,7 @@
 // Usage: PILOTERR_API_KEY=your-key php product.php
 
 $params = http_build_query([
-    'query' => 'https://microlaunch.net/p/koru',
+    'query' => 'koru',
 ]);
 
 $ch = curl_init('https://api.piloterr.com/v2/microlaunch/product?' . $params);

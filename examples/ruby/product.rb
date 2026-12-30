@@ -5,7 +5,7 @@ require "net/http"
 require "uri"
 
 uri = URI("https://api.piloterr.com/v2/microlaunch/product")
-uri.query = URI.encode_www_form('query' => 'https://microlaunch.net/p/koru')
+uri.query = URI.encode_www_form('query' => 'koru')
 
 request = Net::HTTP::Get.new(uri)
 request["x-api-key"] = ENV.fetch("PILOTERR_API_KEY")

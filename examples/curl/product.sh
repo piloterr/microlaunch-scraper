@@ -5,4 +5,4 @@ set -euo pipefail
 
 curl -sS --fail-with-body -G "https://api.piloterr.com/v2/microlaunch/product" \
   -H "x-api-key: ${PILOTERR_API_KEY}" \
-  --data-urlencode query=https://microlaunch.net/p/koru
+  --data-urlencode query=koru

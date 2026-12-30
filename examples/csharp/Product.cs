@@ -10,7 +10,7 @@ using var http = new HttpClient { Timeout = TimeSpan.FromSeconds(120) };
 http.DefaultRequestHeaders.Add("x-api-key", apiKey);
 
 var query =
-    "query=" + Uri.EscapeDataString("https://microlaunch.net/p/koru");
+    "query=" + Uri.EscapeDataString("koru");
 
 var response = await http.GetAsync("https://api.piloterr.com/v2/microlaunch/product?" + query);
 var body = await response.Content.ReadAsStringAsync();
